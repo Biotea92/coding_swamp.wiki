@@ -19,3 +19,7 @@ Welcome to the coding_swamp wiki!
 # JWT token 적용기
 
 [JWT token](https://github.com/Kwoojong/coding_swamp/wiki/JWT-Token-%EC%A0%81%EC%9A%A9%EA%B8%B0)
+
+# CustomException 적용기
+
+[CustomException](https://github.com/Kwoojong/coding_swamp/wiki/Custom-Exception-%EC%A0%81%EC%9A%A9%EA%B8%B0)
