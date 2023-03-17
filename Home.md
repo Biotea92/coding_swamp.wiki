@@ -14,3 +14,5 @@ Welcome to the coding_swamp wiki!
 
 # Features 구현기능
 
+[Features](https://github.com/Kwoojong/coding_swamp/wiki/Features-:-%EA%B5%AC%ED%98%84-%EA%B8%B0%EB%8A%A5)
+
