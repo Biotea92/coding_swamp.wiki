@@ -9,3 +9,5 @@ Welcome to the coding_swamp wiki!
 [API 문서](http://52.79.50.196:8080/docs/index.html) 
 
 # ERD
+
+[ERD (DB 스키마)](https://github.com/Kwoojong/coding_swamp/wiki/1.-ERD-(DB-%EC%8A%A4%ED%82%A4%EB%A7%88))
